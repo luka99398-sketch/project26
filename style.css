@@ -1,0 +1,140 @@
+body{
+    background-color:  hsl(220, 50%, 9%);
+}
+.container{
+    background-color: hsl(219, 30%, 18%);
+color: white;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+.signin{
+    display: flex;
+    gap: 20px;
+    color: gray;
+    padding: 10px;
+}
+.bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bottom p{
+    color: rgb(172, 171, 171);
+    display: flex;
+}
+.bottom button{
+    background-color:  hsl(198, 60%, 50%);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    width: 170px;
+    height: 30px;
+}
+#img1{
+width: 570px;
+}
+.container2{
+    background-color:  hsl(218, 28%, 13%);
+    color: white;
+    padding: 200px;
+}
+.information{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    place-items: center;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 0px;
+}
+.info img{
+    width: 100px;
+}
+.info p{
+    color: rgb(151, 151, 151);
+}
+.productive{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.right p{
+    color: gainsboro;
+}
+.right a{
+    color: hsl(176, 68%, 64%);
+}
+.comments{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.comment{
+     background-color: hsl(219, 30%, 18%);
+    gap: 20px;
+    padding: 20px;
+}
+.comment img{
+    width: 35px;
+    border-radius: 50%;
+}
+.profile{
+    display: flex;
+    gap: 20px;
+}
+.container3{
+    background-color: hsl(217, 28%, 16%) ;
+    color: white;
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    margin-left: 650px;
+    margin-bottom: 100px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.early{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.early p{
+color: gainsboro;
+}
+.early input{
+    width: 80%;
+    border-radius: 30px;
+    height: 30px;
+}
+.early button{
+        background-color:  hsl(198, 60%, 50%);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    width: 170px;
+    height: 30px;
+}
+.search{ 
+    display: flex;
+}
+.container4{
+    display: flex;
+    color: gainsboro;
+    gap: 200px;
+    padding: 40px;
+    justify-content: center;
+}
+ .container4 ul li{
+    direction: none;
+ }
